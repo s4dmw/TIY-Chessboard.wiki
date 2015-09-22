@@ -53,3 +53,13 @@ r,n,b,q,k,b,n,r
   - by placing the letter representing the moved piece in the space the piece was moved to
 - What should happen when a piece is captured?
   - that piece/letter should be deleted from the array
+
+#### User Stories
+- A user can move a chess piece to see the win/draw statistics (of games in the database for possible next moves
+- A user can step back through moves to view previous moves or change those moves
+- A user can step forward through moves (if they have gone back) to view the next moves in sequence
+- A user can reset the game/board in order to start over
+- A user can flip sides (white/black) in order to have a different view of the board/game
+- A user can select a related opening sequence in order to view games that had similar starting sequences
+- A user can choose a move from the list of moves/statistics at right to...do something?
+- A user can search games in order to see the move sequences of particular games 
