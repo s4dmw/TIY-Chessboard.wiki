@@ -42,8 +42,14 @@ r,n,b,q,k,b,n,r
 
 #### Questions: 
 - How is that example a Model of a chessboard?
+  - it consists of an 8x8 grid of spaces that represent the squares on a chessboard
 - What are the representations of the pieces?
+  - uppercase and lowercase letters represent the pieces. uppercase represent one "side", lowercase represent the other "side"
 - What attributes of the pieces are represented?
+  - the first letter of the name of each piece type
 - What attributes of the board are represented?
+  - the 8x8 grid
 - How are moves recorded on the board?
+  - by placing the letter representing the moved piece in the space the piece was moved to
 - What should happen when a piece is captured?
+  - that piece/letter should be deleted from the array
